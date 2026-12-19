@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《加賀国山中鉱泉試験成蹟表》（明治，千葉大學附屬圖書館亥鼻分館，國書 300055935） / Kaga no kuni Yamanaka kōsen shiken seisekihyō — Mineral water at Yamanaka Hot Springs, Japan</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>Zenodo</publisher><idno type="DOI">10.5281/zenodo.25418144</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「加賀国山中鉱泉試験成蹟表」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055935">62849～45</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗表示暫讀，□ 表示殘缺或未辨，空格區隔表項。保留原件的歷史用語，未加現代標點。 Each div represents an editorial zone, from right to left. See glosses.json for separate readings.</p></editorialDecl></encodingDesc></teiHeader><text xml:lang="ja"><body><pb n="1" facs="https://kokusho.nijl.ac.jp/biblio/300055935/canvas/0"/><div n="1">
+<ab xml:id="T1-01" type="column" n="1">加賀國山中鑛泉試驗成蹟表</ab>
+<ab xml:id="T1-02" type="column" n="2">泉質　鹽類泉</ab>
+<ab xml:id="T1-03" type="column" n="3">無色透明臭氣ナク味稍澁<unclear>歛</unclear>ナリ其反應ハ亞兒加里性ニシテ</ab>
+<ab xml:id="T1-04" type="column" n="4">含有スル所各成分左ノ如シ</ab>
+<ab xml:id="T1-05" type="column" n="5">亞兒加里　加爾基　麻<unclear>倔</unclear>涅失亞　礬土　鐵　硫酸</ab>
+<ab xml:id="T1-06" type="column" n="6">鹽酸　硼酸　硅酸</ab>
+</div>
+<div n="2">
+<ab xml:id="T2-01" type="column" n="1">外浴之効</ab>
+<ab xml:id="T2-02" type="column" n="2">脚氣　不潔ノ空氣ヲ呼吸シ依テ血液ノ変性スル爲ニ發</ab>
+<ab xml:id="T2-03" type="column" n="3">ス諸病</ab>
+<ab xml:id="T2-04" type="column" n="4">筋麻痺　全身<unclear>豚</unclear>痺或ハ半身不遂其他手足若シクハ顔面壱</ab>
+<ab xml:id="T2-05" type="column" n="5">部ノ麻痺スル諸病</ab>
+</div>
+<div n="3">
+<ab xml:id="T3-01" type="column" n="1">梅毒　揚梅瘡骨痛其他全身頑固ノ諸病</ab>
+<ab xml:id="T3-02" type="column" n="2">子宮病　月經不調其他血道腰氣帶下長血白血等ノ諸病</ab>
+<ab xml:id="T3-03" type="column" n="3">皮膚病　<unclear>疥</unclear>癬小瘡痔疾頑癬潰瘍等ノ諸病</ab>
+<ab xml:id="T3-04" type="column" n="4">僂麻質斯　身ヲ風寒雨濕ニ晒スカ爲ニ發スル諸病</ab>
+<ab xml:id="T3-05" type="column" n="5">膀胱加答爾　麻<gap reason="illegible"/>消渴等ノ諸病</ab>
+<ab xml:id="T3-06" type="column" n="6">疝痛　各部ノ筋肉疼痛スルノ諸病</ab>
+<ab xml:id="T3-07" type="column" n="7">傳染病　コレラ赤痢等ノ流行諸病</ab>
+</div>
+<div n="4">
+<ab xml:id="T4-01" type="column" n="1">飲用之効</ab>
+<ab xml:id="T4-02" type="column" n="2">慢性腸加答爾ニ下痢ヲ發スルノ諸病</ab>
+<ab xml:id="T4-03" type="column" n="3">但入浴ハ大抵一日ニ二度若シク三度ヲ常法トス</ab>
+<ab xml:id="T4-04" type="column" n="4">山中温泉元</ab>
+<ab xml:id="T4-05" type="column" n="5">月　日　<unclear>以</unclear>づみ</ab>
+</div></body></text></TEI>
